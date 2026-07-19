@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+    <CustomAction
+        Title="HideViewDropdown"
+        Location="ClientSideExtension.ApplicationCustomizer"
+        ClientSideComponentId="508f79d5-ade6-4977-b1bd-93163a144180"
+        ClientSideComponentProperties="{&quot;testMessage&quot;:&quot;Test message&quot;}">
+    </CustomAction>
+</Elements>

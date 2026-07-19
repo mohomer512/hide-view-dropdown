@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/core-build/serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "http://spse26h/GM/Lists/View%20Control%20Test/AllItems.aspx",
+      "customActions": {
+        "508f79d5-ade6-4977-b1bd-93163a144180": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "testMessage": "Test message"
+          }
+        }
+      }
+    },
+    "hideViewDropdown": {
+      "pageUrl": "http://spse26h/GM/Lists/View%20Control%20Test/AllItems.aspx",
+      "customActions": {
+        "508f79d5-ade6-4977-b1bd-93163a144180": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "testMessage": "Test message"
+          }
+        }
+      }
+    }
+  }
+}
